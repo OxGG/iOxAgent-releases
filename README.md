@@ -2,7 +2,7 @@
 
 Un agente personal para tu computadora. Chateas con él, le das una carpeta para trabajar, y lo que aprende de ti se queda guardado en tu PC.
 
-Aquí solo están los instaladores. El código no es público. Página: [ioxagent.com](https://ioxagent.com)
+Aquí solo están los instaladores. El código no es público.
 
 > **Beta cerrada.** Para usarla necesitas una llave que te da iOx.
 
