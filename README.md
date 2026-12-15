@@ -4,7 +4,7 @@ Un agente personal para tu computadora. Chateas con él, le das una carpeta para
 
 Aquí solo están los instaladores. El código no es público.
 
-> **Beta cerrada.** Para usarla necesitas una llave que te da iOx.
+> **Beta cerrada.** Para usarla necesitas la llave que te fue otorgada.
 
 ## Descargar
 
